@@ -5,12 +5,12 @@
   // Figma prototype frames of the web app: W-01 Acceso and W-01b Iniciar sesión.
   const ctaTargets = {
     desktop: {
-      signup: 'https://app.upcx.tech/acceso/registro',
-      login: 'https://app.upcx.tech/acceso/iniciar-sesion',
+      signup: 'https://upcx-staging.onrender.com/acceso/registro',
+      login: 'https://upcx-staging.onrender.com/acceso/iniciar-sesion',
     },
     mobile: {
-      signup: 'https://app.upcx.tech/acceso/registro',
-      login: 'https://app.upcx.tech/acceso/iniciar-sesion',
+      signup: 'https://upcx-staging.onrender.com/acceso/registro',
+      login: 'https://upcx-staging.onrender.com/acceso/iniciar-sesion',
     },
   };
 
