@@ -197,20 +197,9 @@ textarea {
 }
 
 .brand-mark {
-  display: grid;
-  place-items: center;
+  flex-shrink: 0;
   width: 36px;
   height: 36px;
-  border-radius: 11px;
-  background: var(--primary);
-  color: #fff;
-}
-
-.brand-mark .icon {
-  width: 20px;
-  height: 20px;
-  fill: currentColor;
-  stroke-width: 1.5;
 }
 
 .brand-name {
